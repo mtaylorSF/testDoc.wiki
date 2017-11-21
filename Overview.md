@@ -1,0 +1,3 @@
+If you read the TDI Overview, one of the main problems with security today is that security can be expensive to implement throughout a device life-cycle.
+
+The primary purpose of this SDK is to reduce the time, cost and risk associated with developing complex cryptographic workflows as it relates to application messaging and identity and to reduce cost and complexity of software development for ecosystem partners by facilitating re-use via portable and extensible components and clean abstractions, improving interoperability and minimizing API fragmentation across a heterogeneous IoT implementation.
